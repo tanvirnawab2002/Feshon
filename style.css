@@ -1,0 +1,7 @@
+body{font-family:Arial;margin:0;padding:0;background:#fafafa;color:#222;}
+header{background:black;color:white;padding:15px;}
+nav a{color:white;margin-right:10px;text-decoration:none;}
+.hero{text-align:center;padding:60px;background:#eee;}
+.btn{background:black;color:white;padding:10px 20px;text-decoration:none;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px;}
+.product-card{background:white;padding:15px;border-radius:6px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
